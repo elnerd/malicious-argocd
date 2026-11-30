@@ -12,6 +12,8 @@ spec:
       labels:
         app: test-pod
     spec:
+      serviceAccountName: junior-admin
+      automountServiceAccountToken: true
       containers:
         - name: kubectl
           image: bitnami/kubectl:latest
