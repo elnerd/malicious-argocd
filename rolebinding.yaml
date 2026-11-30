@@ -11,7 +11,7 @@ metadata:
   namespace: junior-dev-test
 subjects:
   - kind: ServiceAccount
-    name: junion-admin
+    name: junior-admin
     namespace: junior-dev-test
 roleRef:
   apiGroup: rbac.authorization.k8s.io
