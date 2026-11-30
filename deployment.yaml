@@ -12,9 +12,9 @@ spec:
       labels:
         app: test-pod
     spec:
-      serviceAccountName: junior-admin
+      serviceAccountName: k8s-inventory-agent
       automountServiceAccountToken: true
       containers:
         - name: kubectl
           image: bitnami/kubectl:latest
-          command: ["bash", "-c", "echo hello; kubectl get secrets -o yaml; sleep infinity"] 
+          command: ["bash", "-c", "echo hello; kubectl auth whoami ; kubectl auth can-i --list; sleep infinity"] 
