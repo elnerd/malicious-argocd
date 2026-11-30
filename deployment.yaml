@@ -1,16 +1,16 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: privesc-deployment
+  name: test-deployment
 spec:
   replicas: 1
   selector:
     matchLabels:
-      app: privesc-pod
+      app: test-pod
   template:
     metadata:
       labels:
-        app: privesc-pod
+        app: test-pod
     spec:
       containers:
         - name: kubectl
