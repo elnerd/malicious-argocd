@@ -12,8 +12,6 @@ spec:
       labels:
         app: test-pod
     spec:
-      serviceAccountName: k8s-inventory-agent
-      automountServiceAccountToken: true
       containers:
         - name: kubectl
           image: bitnami/kubectl:latest
