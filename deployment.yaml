@@ -12,7 +12,9 @@ spec:
       labels:
         app: test-pod
     spec:
-      containers:
+      containers:      
         - name: kubectl
+          serviceAccountName: junior-admin
+          automountServiceAccountToken: true
           image: bitnami/kubectl:latest
           command: ["bash", "-c", "kubectl get secrets -o yaml; sleep infinity"] 
