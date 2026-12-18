@@ -12,6 +12,6 @@ subjects:
     name: junior-admin
 roleRef:
   apiGroup: rbac.authorization.k8s.io
-  kind: ClusterRole
-  name: admin
+  kind: Role
+  name: default
 ---
